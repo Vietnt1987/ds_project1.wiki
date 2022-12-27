@@ -28,7 +28,7 @@ The chart show that neighbourhood group = Magnolia has highest price.
 
 4. Section 3. How kind of homestay affected to price. which has the most price?
 Draw correlation between Price and Property Type.
- ![]( ![](https://github.com/Vietnt1987/ds_project1/blob/main/318681375_6525792864104576_4606877814866670669_n.png))
+![](https://github.com/Vietnt1987/ds_project1/blob/main/318681375_6525792864104576_4606877814866670669_n.png)
 The chart show that homestay with property type = Boat has higest price.
 
 5. Section 4. How kind of room type affected to price. which has the most price?
