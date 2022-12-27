@@ -1,6 +1,6 @@
 How you choose homestay with correct price when traveling in Seattle with Airbnb data?
 This investigation using database provided from link [https://www.kaggle.com/airbnb/seattle/data](https://www.kaggle.com/airbnb/seattle/data)
- 
+ ![](https://github.com/Vietnt1987/ds_project1/blob/main/320759733_1523672541449120_2312859813467146584_n.png)
 1. Introduction.
 When investigating homestay in Seattle, i’m most interested in checking price of homestay to know about all characteristics affected to the price. So, my questions are:
 Which quatities affect to price and what is the most affected to price ?
