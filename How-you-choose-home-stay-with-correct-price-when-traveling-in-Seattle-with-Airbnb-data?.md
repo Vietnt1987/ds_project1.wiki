@@ -43,16 +43,9 @@ The chart show that room type = Entire home/apt has highest price.
 
 **6. Conclusion.**
 Now we can conclude as following:
-— 
-***
-The price of homestay in Seattle are affected by properties bathrooms, bedrooms, beds, guests_included. The most affected property is bedrooms. This variable correlates with price linear. When the bedrooms increases, it will lead to price increase.
-—
-***
- Homestay have neighbourhood_group_cleansed = Magnolia has the highest price
-— 
-***
-Homestay have property type = boat has the highest price.
-— 
-***
-Homestays have room type = Entire home/apt has the highest price.
+
+— The price of homestay in Seattle are affected by properties bathrooms, bedrooms, beds, guests_included. The most affected property is bedrooms. This variable correlates with price linear. When the bedrooms increases, it will lead to price increase.
+— Homestay have neighbourhood_group_cleansed = Magnolia has the highest price
+— Homestay have property type = boat has the highest price.
+— Homestays have room type = Entire home/apt has the highest price.
 
